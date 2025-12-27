@@ -1,0 +1,28 @@
+.slot-mini {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 12px;
+  }
+  
+  .reel {
+    width: 60px;
+    height: 60px;
+    background: #020617;
+    border: 2px solid #334155;
+    border-radius: 8px;
+    font-size: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .slot-spin-btn {
+    background: #facc15;
+    color: #000;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  
